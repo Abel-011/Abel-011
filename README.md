@@ -7,7 +7,7 @@
 ## 🚀 Sobre mim
 
 * 🎓 Cursando Bacharelado em Ciência da Computação.
-* 🌱 Atualmente estudando **Java, Spring Boot, HTML, CSS, JavaScript**.
+* 🌱 Atualmente estudando **Java, Spring Boot, HTML, CSS, JavaScript e dart/flutter**.
 * 💡 Gosto de desenvolver aplicações e enfrentar novos desafios.
 * 🤝 Aberto a colaborar em projetos e aprender com outros desenvolvedores.
 * 📚 Buscando constantemente evoluir como desenvolvedor.
